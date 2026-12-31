@@ -31,6 +31,8 @@
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
     all("[data-t]").forEach(function (el) { el.textContent = T[l][el.getAttribute("data-t")]; });
     sel.value = l;
+    // without a country Apple's website falls back to the US store, so Turkish visitors get the Turkish one
+    all(".apps a").forEach(function (x) { x.href = "https://apps.apple.com/" + (l === "tr" ? "tr/" : "") + "app/" + x.href.match(/id\d+/)[0] + (l === "tr" ? "?l=tr" : ""); });
   }
   var sel = $("#lang");
   Object.keys(T).forEach(function (l) { sel.add(new Option(T[l].n, l)); });
