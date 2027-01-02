@@ -1,0 +1,39 @@
+/* the page is a flight: one picture of the game after the other, the bird in front of them, the words in the landscape */
+.valley .bar { position: absolute; inset: 0 0 auto; z-index: 12; text-shadow: 0 1px 10px rgb(6 30 24 / 0.7); }
+.valley .bar button { min-height: 44px; font-weight: 700; text-shadow: inherit; }
+.valley .name { visibility: hidden; }
+.view { position: relative; height: 100vh; height: 100svh; min-height: 480px; overflow: hidden; }
+.view img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transform-origin: 50% 54%; }
+/* the photograph itself gets darker where the words stand */
+.view::after { content: ""; position: absolute; inset: 0; background: linear-gradient(0deg, rgb(4 26 20 / 0.86), rgb(4 26 20 / 0.5) 24%, transparent 52%), linear-gradient(180deg, rgb(4 26 20 / 0.4), transparent 16%); }
+.say { position: absolute; z-index: 1; left: clamp(20px, 5vw, 64px); right: clamp(20px, 5vw, 64px); bottom: calc(clamp(28px, 7vh, 72px) + env(safe-area-inset-bottom)); max-width: 620px; text-shadow: 0 2px 18px rgb(4 26 20 / 0.6); }
+.say h1, .say h2 { font-size: clamp(38px, 6.4vw, 84px); }
+.say h1 { font-size: clamp(32px, 4.4vw, 60px); }
+.say p { margin-top: 12px; font-size: clamp(18px, 1.5vw, 21px); line-height: 1.45; max-width: 30em; text-wrap: pretty; }
+.stores { font-weight: 800; }
+.stores a { display: inline-flex; align-items: center; min-height: 48px; margin-inline-end: 26px; font-size: 1.15em; }
+.stores span { color: var(--sun); }
+#bird, .try { display: none; }
+footer { position: relative; z-index: 11; background: var(--pine); opacity: 1; }
+
+@media (min-aspect-ratio: 1/1) {
+  .view::after { background: linear-gradient(90deg, rgb(4 26 20 / 0.82), rgb(4 26 20 / 0.46) 30%, transparent 54%), linear-gradient(0deg, rgb(4 26 20 / 0.5), transparent 30%), linear-gradient(180deg, rgb(4 26 20 / 0.4), transparent 16%); }
+  .say { max-width: min(560px, 36vw); }
+  #start .say { max-width: min(520px, 34vw); }
+  .say h2 { font-size: clamp(30px, min(5.2vw, 11.5vh), 80px); }
+  .say h1 { font-size: clamp(24px, min(3.3vw, 8vh), 50px); }
+}
+
+/* the letters of the first picture stay bright */
+#start .view::after { background: radial-gradient(130% 62% at 0% 100%, rgb(4 26 20 / 0.9), rgb(4 26 20 / 0.5) 45%, transparent 78%); }
+@media (max-width: 400px) { .valley .bar { padding-inline: 16px; gap: 12px; } .valley .bar nav { gap: 16px; } .valley .name { display: none; } .valley .bar { justify-content: flex-end; } }
+
+/* with the script: the pictures stand still and come closer, each fades into the next one */
+.fly .scene { height: 190vh; } .fly .scene.last { height: 150vh; }
+.fly .view { position: fixed; inset: 0; height: 100lvh; min-height: 0; visibility: hidden; opacity: 0; }
+.fly .say { bottom: calc(100lvh - 100svh + clamp(28px, 7vh, 72px) + env(safe-area-inset-bottom)); }
+.fly .view img { will-change: transform; }
+.fly .try { display: inline; }
+.fly #bird { display: block; position: fixed; z-index: 10; left: 50%; top: 52%; width: min(58vw, 46vh); aspect-ratio: 1; margin: calc(min(58vw, 46vh) / -2) 0 0 calc(min(58vw, 46vh) / -2); background-size: 800% 100%; pointer-events: none; opacity: 0; will-change: transform; filter: drop-shadow(0 14px 16px rgb(4 26 20 / 0.28)); }
+@media (min-aspect-ratio: 1/1) { .fly #bird { width: 40vh; margin: -20vh 0 0 -20vh; } }
+@media (max-height: 460px) { #start img { object-position: 50% 0; } .valley .bar { padding-top: 0; } .say p { font-size: 16px; margin-top: 8px; } .say, .fly .say { max-width: 40vw; bottom: 22px; } }

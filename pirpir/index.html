@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>PIRPIR: Bird Valley Flight</title>
+  <meta name="description" content="Tap to fly a small round bird through a wild 3D valley. Dress it up, beat your record, play offline.">
+  <meta name="theme-color" content="#0b2a22">
+  <link rel="canonical" href="https://chatwrapped.fun/pirpir/">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://chatwrapped.fun/pirpir/">
+  <meta property="og:title" content="PIRPIR: Bird Valley Flight">
+  <meta property="og:description" content="One tap, one small bird, one long river.">
+  <meta property="og:image" content="https://chatwrapped.fun/pirpir/img/acilis.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/pirpir/img/icon.png">
+  <link rel="apple-touch-icon" href="/pirpir/img/icon.png">
+  <link rel="preload" href="/pirpir/figtree.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/pirpir/style.css">
+  <link rel="stylesheet" href="/pirpir/valley.css">
+  <script src="/pirpir/valley.js" defer></script>
+</head>
+<body class="valley">
+  <header class="bar">
+    <span class="name">PIRPIR</span>
+    <nav>
+      <a href="/pirpir/privacy/" data-tr="Gizlilik">Privacy</a>
+      <a href="/pirpir/support/" data-tr="Destek">Support</a>
+      <button type="button" id="lang" lang="tr">Türkçe</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="scene" id="start">
+      <div class="view">
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="/pirpir/img/acilis-dar.jpg"><img src="/pirpir/img/acilis.jpg" width="2000" height="1125" alt="A small yellow bird on a green pipe above a river, behind it the letters PIRPIR" data-tr-alt="Nehrin üstünde yeşil bir boruda duran küçük sarı kuş, arkasında PIRPIR yazısı" fetchpriority="high"></picture>
+        <div class="say low">
+          <h1 data-tr="Tek dokunuş, minik bir kuş, upuzun bir nehir.">One tap, one small bird, one long river.</h1>
+          <p class="stores"><span data-tr="Yakında App Store ve Google Play’de">Soon on the App Store and Google Play</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="scene" data-bird="sade">
+      <div class="view">
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="/pirpir/img/vadi-dar.jpg"><img src="/pirpir/img/vadi.jpg" width="2000" height="1125" alt="The valley: green pipes arch out of the forest over the river, a kingfisher flies along" data-tr-alt="Vadi: ormandan nehre uzanan yeşil borular ve yanda uçan bir yalıçapkını" loading="lazy"></picture>
+        <div class="say"><h2 data-tr="Dokun, kanat çırpsın.">Tap, and it flaps.</h2><p><span data-tr="Aralıktan geçtiğin her boru bir sayı.">Every gap you fly through counts.</span> <span class="try" data-tr="Burada da dene: ekrana dokun.">Try it right here: tap the screen.</span></p></div>
+      </div>
+    </section>
+
+    <section class="scene" data-bird="kasif">
+      <div class="view">
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="/pirpir/img/selale-dar.jpg"><img src="/pirpir/img/selale.jpg" width="2000" height="1125" alt="A gorge with waterfalls left and right of the river" data-tr-alt="Nehrin iki yanında şelaleler olan bir boğaz" loading="lazy"></picture>
+        <div class="say"><h2 data-tr="Nehir hiç kesilmez.">The river never stops.</h2><p data-tr="Çayırdan boğaza, şelalelerden ulu ağaçlara: altı manzara, arada yükleme ekranı yok.">From the meadow into the gorge, past waterfalls and ancient trees: six landscapes and no loading screen between them.</p></div>
+      </div>
+    </section>
+
+    <section class="scene">
+      <div class="view">
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="/pirpir/img/sahin-dar.jpg"><img src="/pirpir/img/sahin.jpg" width="2000" height="1125" alt="A hawk dives at the small bird in front of a waterfall" data-tr-alt="Şelalenin önünde küçük kuşa dalan bir şahin" loading="lazy"></picture>
+        <div class="say"><h2 data-tr="Fazla yükselme.">Don’t climb too high.</h2><p data-tr="Yukarıda bir şahin dönüyor ve aç.">A hawk is circling up there, and it is hungry.</p></div>
+      </div>
+    </section>
+
+    <section class="scene">
+      <div class="view">
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="/pirpir/img/pazar-dar.jpg"><img src="/pirpir/img/pazar.jpg" width="2000" height="1125" alt="The market on the river in the evening: a golden bird with crown and medal" data-tr-alt="Akşam vakti nehirdeki pazar: taçlı ve madalyalı altın bir kuş" loading="lazy"></picture>
+        <div class="say"><h2 data-tr="Kuşunu giydir.">Dress up your bird.</h2><p data-tr="34 kombin, 21 yol arkadaşı, toplam 391 parça: pilottan korsana, Anka kuşuna.">34 outfits, 21 companions, 391 pieces in all: from pilot and pirate to phoenix.</p></div>
+      </div>
+    </section>
+
+    <section class="scene last" data-bird="noel">
+      <div class="view">
+        <picture><source media="(max-aspect-ratio: 1/1)" srcset="/pirpir/img/kis-dar.jpg"><img src="/pirpir/img/kis.jpg" width="2000" height="1125" alt="The valley in winter: snow, lit fir trees, a log cabin and a sleigh in the sky" data-tr-alt="Kışın vadi: kar, ışıklı çamlar, ahşap bir kulübe ve gökte bir kızak" loading="lazy"></picture>
+        <div class="say"><h2 data-tr="İstersen kar yağar.">Make it snow.</h2><p data-tr="Ana ekrandan tek dokunuşla kış gelir.">One tap on the home screen, and winter comes.</p>
+          <p class="stores"><span data-tr="Yakında App Store ve Google Play’de">Soon on the App Store and Google Play</span></p></div>
+      </div>
+    </section>
+  </main>
+  <div id="bird" aria-hidden="true"></div>
+
+  <footer>
+    <a href="/pirpir/privacy/" data-tr="Gizlilik">Privacy</a>
+    <a href="/pirpir/support/" data-tr="Destek">Support</a>
+    <a href="mailto:destek@chatwrapped.fun?subject=PIRPIR">destek@chatwrapped.fun</a>
+    <span>© 2027 Erkan Kolakan</span>
+  </footer>
+</body>
+</html>
