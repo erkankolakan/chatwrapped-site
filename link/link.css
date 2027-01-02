@@ -10,8 +10,8 @@
 html[lang="ar"]{--font:"IBM Plex Sans Arabic",system-ui,sans-serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{background:var(--bg);color-scheme:dark;-webkit-text-size-adjust:100%}
-body{font:400 16px/1.45 var(--font);color:var(--fg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
-#sky{position:fixed;inset:0;width:100%;height:100%}
+body{position:relative;font:400 16px/1.45 var(--font);color:var(--fg);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+#sky{position:absolute;inset:0;width:100%;height:100%}
 
 main{position:relative;min-height:100svh;max-width:432px;margin:0 auto;display:flex;flex-direction:column;align-items:center;
   padding:calc(20px + env(safe-area-inset-top)) 20px calc(14px + env(safe-area-inset-bottom))}
@@ -20,13 +20,14 @@ main{position:relative;min-height:100svh;max-width:432px;margin:0 auto;display:f
 h1{font:700 clamp(44px,12vw,52px)/1.05 "Instrument Sans",system-ui,sans-serif;letter-spacing:-.045em;text-align:center}
 .lead{margin-top:10px;font-size:17px;color:var(--soft);text-align:center;text-wrap:balance}
 
-.apps{position:relative;width:100%;margin-top:26px}
-.pill{position:absolute;inset:0 0 auto;height:68px;border-radius:22px;background:#fff;transition:transform .7s var(--out)}
-.apps a{position:relative;display:flex;align-items:center;gap:14px;height:68px;padding:0 18px 0 12px;border-radius:22px;color:var(--fg);text-decoration:none;transition:color .35s;-webkit-tap-highlight-color:transparent}
-html[dir="rtl"] .apps a{padding:0 12px 0 18px}
+.apps{position:relative;width:100%;margin-top:22px}
+.pill{position:absolute;inset:0 0 auto;height:62px;border-radius:22px;background:#fff;transition:transform .7s var(--out),height .4s var(--out)}
+.apps a{position:relative;display:flex;align-items:center;gap:14px;min-height:62px;padding:9px 18px 9px 10px;border-radius:22px;color:var(--fg);text-decoration:none;transition:color .35s;-webkit-tap-highlight-color:transparent}
+html[dir="rtl"] .apps a{padding:9px 10px 9px 18px}
 .apps img{flex:none;border-radius:12px}
 .txt{flex:1;min-width:0;display:flex;flex-direction:column}
 .txt b{font-weight:600;font-size:17px;line-height:1.25;letter-spacing:-.015em}
+.txt i{font-style:normal}
 .txt small{font-size:14px;line-height:1.35;color:var(--soft);transition:color .35s}
 html[lang="ar"] b,html[lang="ar"] small{letter-spacing:0}
 .apps svg{flex:none;width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round;opacity:.45;transition:opacity .35s}
@@ -36,12 +37,13 @@ html[dir="rtl"] .apps svg{transform:scaleX(-1)}
 .apps a.on svg{opacity:1}
 .apps a:active img{transform:scale(.94)}
 
-footer{width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:18px;padding:0 12px;font-size:14px;color:var(--soft)}
+footer{width:100%;display:flex;justify-content:space-between;align-items:center;margin-top:10px;padding:0 12px;font-size:14px;color:var(--soft)}
 footer a,footer select{color:inherit;font:inherit;min-height:44px;display:inline-flex;align-items:center;text-decoration:none;background:none;border:0;cursor:pointer;border-radius:8px}
 footer select{appearance:none;-webkit-appearance:none;text-align:end}
 footer option{background:#111;color:#fff}
 @media (hover:hover){footer a:hover,footer select:hover{color:var(--fg)}}
 :focus-visible{outline:2px solid #fff;outline-offset:3px}
 
-@media (min-width:700px) and (min-height:760px){main{padding-bottom:32px}h1{font-size:60px}}
+@media (min-width:700px) and (min-height:760px){main{padding-bottom:32px}h1{font-size:56px}}
+@media (max-width:420px){.stage{min-height:240px}.txt i{display:none}.lead{font-size:16px}.txt small{font-size:13.5px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}

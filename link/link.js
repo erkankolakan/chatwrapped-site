@@ -5,14 +5,14 @@
 
   /* ---------- language ---------- */
   var T = {
-    en: { n: "English", lead: "Small, odd, fun things for your phone.", bs: "Slice burgers to the beat", ppn: "Pore Pop Spa", pp: "Pop blackheads, hear the ASMR", cwn: "Chat Wrapped", cw: "Your chat's year as a story", mail: "Contact" },
-    tr: { n: "Türkçe", lead: "Telefonun için küçük, tuhaf, eğlenceli şeyler.", bs: "Burgerleri ritme göre dilimle", ppn: "Pore Pop Spa: Siyah Nokta", pp: "Siyah noktaları patlat, ASMR'ı dinle", cwn: "Chat Wrapped: Mesaj Analizi", cw: "Sohbetinin bir yıllık hikâyesi", mail: "İletişim" },
-    es: { n: "Español", lead: "Cosas pequeñas, raras y divertidas para tu móvil.", bs: "Corta hamburguesas al ritmo", ppn: "Pore Pop Spa", pp: "Revienta puntos negros con ASMR", cwn: "Chat Wrapped", cw: "El año de tu chat en una historia", mail: "Contacto" },
-    "pt-BR": { n: "Português", lead: "Coisas pequenas, estranhas e divertidas para o seu celular.", bs: "Corte hambúrgueres no ritmo", ppn: "Pore Pop Spa", pp: "Estoure cravos ao som de ASMR", cwn: "Chat Wrapped", cw: "O ano da sua conversa em uma história", mail: "Contato" },
-    de: { n: "Deutsch", lead: "Kleine, schräge, lustige Dinge fürs Handy.", bs: "Burger im Takt zerschneiden", ppn: "Pore Pop Spa", pp: "Mitesser ausdrücken mit ASMR-Sound", cwn: "Chat Wrapped", cw: "Das Jahr deines Chats als Story", mail: "Kontakt" },
-    it: { n: "Italiano", lead: "Cose piccole, strane e divertenti per il tuo telefono.", bs: "Affetta burger a ritmo", ppn: "Pore Pop Spa", pp: "Via i punti neri, a suon di ASMR", cwn: "Chat Wrapped", cw: "L'anno della tua chat in una storia", mail: "Contatti" },
-    id: { n: "Indonesia", lead: "Hal-hal kecil, aneh, dan seru untuk ponselmu.", bs: "Iris burger mengikuti irama", ppn: "Pore Pop Spa", pp: "Pencet komedo, nikmati ASMR-nya", cwn: "Chat Wrapped", cw: "Setahun obrolanmu jadi cerita", mail: "Kontak" },
-    ar: { n: "العربية", lead: "أشياء صغيرة وغريبة وممتعة لهاتفك.", bs: "قطّع البرغر على الإيقاع", ppn: "Pore Pop Spa", pp: "أزل الرؤوس السوداء مع أصوات ASMR", cwn: "Chat Wrapped", cw: "عام من محادثتك في قصة", mail: "تواصل" }
+    en: { n: "English", lead: "Small, odd, fun things for your phone.", bs: "Slice burgers to the beat", pp: "Pop blackheads, hear the ASMR", cw: "Your chat's year as a story", mw: "Tuck sleepy cats onto the rug", fl: "A fish your knife can never cut", mail: "Contact" },
+    tr: { n: "Türkçe", lead: "Telefonun için küçük, tuhaf, eğlenceli şeyler.", bs: "Burgerleri ritme göre dilimle", pps: ": Siyah Nokta", pp: "Siyah noktaları ASMR'la patlat", cws: ": Mesaj Analizi", fls: ": Kesilemeyen Balık", cw: "Sohbetinin bir yıllık hikâyesi", mw: "Uykulu kedileri halıya sığdır", fl: "Bıçağından hep kaçan bir balık", mail: "İletişim" },
+    es: { n: "Español", lead: "Cosas pequeñas, raras y divertidas para tu móvil.", bs: "Corta hamburguesas al ritmo", pp: "Revienta puntos negros con ASMR", cw: "El año de tu chat en una historia", mw: "Acomoda gatos dormilones en la alfombra", fl: "Un pez que tu cuchillo nunca corta", mail: "Contacto" },
+    "pt-BR": { n: "Português", lead: "Coisas pequenas, estranhas e divertidas para o seu celular.", bs: "Corte hambúrgueres no ritmo", pp: "Estoure cravos ao som de ASMR", cw: "O ano da sua conversa em uma história", mw: "Encaixe gatos sonolentos no tapete", fl: "Um peixe que sua faca nunca corta", mail: "Contato" },
+    de: { n: "Deutsch", lead: "Kleine, schräge, lustige Dinge fürs Handy.", bs: "Burger im Takt zerschneiden", pp: "Mitesser ausdrücken mit ASMR-Sound", cw: "Das Jahr deines Chats als Story", mw: "Schläfrige Katzen auf den Teppich puzzeln", fl: "Ein Fisch, den kein Messer erwischt", mail: "Kontakt" },
+    it: { n: "Italiano", lead: "Cose piccole, strane e divertenti per il tuo telefono.", bs: "Affetta burger a ritmo", pp: "Via i punti neri, a suon di ASMR", cw: "L'anno della tua chat in una storia", mw: "Sistema gatti assonnati sul tappeto", fl: "Un pesce che il coltello non prende mai", mail: "Contatti" },
+    id: { n: "Indonesia", lead: "Hal-hal kecil, aneh, dan seru untuk ponselmu.", bs: "Iris burger mengikuti irama", pp: "Pencet komedo, nikmati ASMR-nya", cw: "Setahun obrolanmu jadi cerita", mw: "Susun kucing mengantuk di atas karpet", fl: "Ikan yang tak pernah bisa kamu potong", mail: "Kontak" },
+    ar: { n: "العربية", lead: "أشياء صغيرة وغريبة وممتعة لهاتفك.", bs: "قطّع البرغر على الإيقاع", pp: "أزل الرؤوس السوداء مع أصوات ASMR", cw: "عام من محادثتك في قصة", mw: "رتّب القطط الناعسة على السجادة", fl: "سمكة لا تستطيع سكينك قطعها أبدًا", mail: "تواصل" }
   };
   function match(code) {
     var c = String(code || "").toLowerCase().split(/[-_]/)[0];
@@ -29,7 +29,7 @@
   function setLang(l) {
     document.documentElement.lang = l;
     document.documentElement.dir = l === "ar" ? "rtl" : "ltr";
-    all("[data-t]").forEach(function (el) { el.textContent = T[l][el.getAttribute("data-t")]; });
+    all("[data-t]").forEach(function (el) { el.textContent = T[l][el.getAttribute("data-t")] || ""; });
     sel.value = l;
     // without a country Apple's website falls back to the US store, so Turkish visitors get the Turkish one
     all(".apps a").forEach(function (x) { x.href = "https://apps.apple.com/" + (l === "tr" ? "tr/" : "") + "app/" + x.href.match(/id\d+/)[0] + (l === "tr" ? "?l=tr" : ""); });
@@ -44,11 +44,14 @@
 
   /* ---------- list: the white pill follows you, and so does the cat ---------- */
   var reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
-  var links = all(".apps a"), pill = $(".pill"), sim = null;
+  var links = all(".apps a"), pill = $(".pill"), sim = null, cur = 0;
   function show(i) {
+    cur = i;
     links.forEach(function (a, k) { a.classList.toggle("on", k === i); });
-    pill.style.transform = "translateY(" + links[i].offsetTop + "px)";
+    fit();
   }
+  function fit() { pill.style.transform = "translateY(" + links[cur].offsetTop + "px)"; pill.style.height = links[cur].offsetHeight + "px"; }
+  if (window.ResizeObserver) new ResizeObserver(fit).observe($("#apps")); // long words, big system fonts, language change
   links.forEach(function (a, i) {
     a.addEventListener("pointerenter", function () { show(i); });
     a.addEventListener("focus", function () { show(i); if (sim) sim.look(a); });
@@ -128,10 +131,12 @@
     function place() {
       var b = stage.getBoundingClientRect();
       unit = Math.min(b.height * .47, b.width * .44, 215);
-      cx = b.left + b.width / 2; cy = b.top + b.height * .5 - unit * .09;
+      cx = b.left + b.width / 2; cy = b.top + scrollY + b.height * .5 - unit * .09;
     }
     function size() {
-      dpr = Math.min(devicePixelRatio || 1, 2); W = innerWidth; H = cv.clientHeight || innerHeight;
+      var w = cv.clientWidth, h = cv.clientHeight, d = Math.min(devicePixelRatio || 1, 2);
+      if (w === W && h === H && d === dpr) return place(); // the address bar sliding away is not a resize
+      dpr = d; W = w; H = h;
       cv.width = W * dpr; cv.height = H * dpr; gl.viewport(0, 0, cv.width, cv.height); place();
       if (reduce) draw(true);
     }
@@ -145,12 +150,12 @@
       gaze.x = dx / l; gaze.y = dy / l; held = now;
     }
     function smile(sec) { joyUntil = now + sec; }
-    addEventListener("pointermove", function (e) { mx = e.clientX; my = e.clientY; lookAt(mx, my); }, { passive: true });
+    addEventListener("pointermove", function (e) { mx = e.pageX; my = e.pageY; lookAt(mx, my); }, { passive: true });
     addEventListener("pointerdown", function (e) {
-      lookAt(e.clientX, e.clientY);
-      if (Math.hypot(e.clientX - cx, e.clientY - cy) < unit) { // poke the cat
+      lookAt(e.pageX, e.pageY);
+      if (Math.hypot(e.pageX - cx, e.pageY - cy) < unit) { // poke the cat
         smile(1.6); twitchAt = now;
-        var px = (e.clientX - cx) / unit, py = -(e.clientY - cy) / unit;
+        var px = (e.pageX - cx) / unit, py = -(e.pageY - cy) / unit;
         for (var i = 0; i < N; i++) { var j = i * 3, x = p[j] - px, y = p[j + 1] - py, d = Math.hypot(x, y) + .02, f = Math.max(0, .5 - d) * (.1 + pts[i].s * .2) / d; v[j] += x * f; v[j + 1] += y * f; v[j + 2] += f * .1; }
       }
     }, { passive: true });
@@ -228,11 +233,11 @@
 
     var last = 0;
     function frame(ms) { dt = Math.min(.034, (ms - last) / 1000 || .016); last = ms; now += dt; draw(false); requestAnimationFrame(frame); }
-    addEventListener("resize", size); addEventListener("scroll", function () { place(); if (reduce) draw(true); }, { passive: true });
+    addEventListener("resize", size); if (window.ResizeObserver) new ResizeObserver(size).observe(document.body);
     size(); if (!reduce) requestAnimationFrame(frame);
 
     return {
-      look: function (el) { var b = el.getBoundingClientRect(); lookAt(b.left + b.width / 2, b.top + b.height / 2); },
+      look: function (el) { var b = el.getBoundingClientRect(); lookAt(b.left + b.width / 2, b.top + scrollY + b.height / 2); },
       burst: function () {
         free = true; smile(2);
         for (var i = 0; i < N; i++) { var j = i * 3, f = .05 + pts[i].s * .16; v[j] += p[j] * f; v[j + 1] += p[j + 1] * f; v[j + 2] += .04 + pts[i].s * .12; }
